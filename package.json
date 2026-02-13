@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.2.1",
+    "nodemon": "^3.1.11"
+  },
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "name": "ws-mongosse",
+  "version": "1.0.0",
+  "main": "server.js",
+  "author": "hamza",
+  "license": "ISC",
+  "description": ""
+}
